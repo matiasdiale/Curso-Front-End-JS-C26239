@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Natura | Especialidad y Tueste</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+<meta name="description" content="Café Natura: tienda de café de especialidad, granos de origen y tueste artesanal con carrito de compras interactivo.">
+<meta name="keywords" content="café de especialidad, café de origen, tueste artesanal, espresso, tienda de café">
+
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- CSS Externo -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Header y Navegación -->
+    <header class="main-header">
+        <div class="logo">
+            <h1><i class="fa-solid fa-mug-hot"></i> CAFÉ NATURA</h1>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#inicio"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                <li><a href="#productos"><i class="fa-solid fa-store"></i> Productos</a></li>
+                <li><a href="#experiencia"><i class="fa-solid fa-circle-play"></i> Proceso</a></li>
+                <li><a href="#resenas"><i class="fa-solid fa-star"></i> Reseñas</a></li>
+                <li><a href="#contacto"><i class="fa-solid fa-envelope"></i> Contacto</a></li>
+                <li>
+                    <a href="finalizar.html" class="nav-carrito">
+                        <i class="fa-solid fa-cart-shopping"></i> Carrito
+                        <span id="contador-carrito" class="cart-count-inline">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Banner Hero -->
+        <section id="inicio" class="hero-section">
+            <div class="hero-content">
+                <h2>EL AUTÉNTICO SABOR DEL CAFÉ DE ORIGEN</h2>
+                <p>Granos seleccionados a mano, tostados a la perfección para tu taza diaria.</p>
+                <a href="#productos" class="btn"><i class="fa-solid fa-cart-shopping"></i> Ver Catálogo</a>
+            </div>
+        </section>
+
+        <!-- Productos (Se llena dinámicamente con JS) -->
+        <section id="productos" class="productos-section">
+            <h2 class="section-title">Nuestros Productos</h2>
+            <div id="grilla-productos" class="cards-container"></div>
+        </section>
+
+        <!-- Multimedia -->
+        <section id="experiencia" class="media-section">
+            <h2 class="section-title">Conoce Nuestro Proceso</h2>
+            <p class="subtitle">Descubre cómo seleccionamos y tostamos cada grano antes de que llegue a tu mesa.</p>
+            <div class="video-container">
+                <iframe 
+                    src="https://www.youtube.com/embed/a85V_9ij0pU?start=19" 
+                    title="Proceso de tueste de café" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <!-- Reseñas (Grid) -->
+        <section id="resenas" class="resenas-section">
+            <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+            <div class="grid-resenas">
+                <div class="resena-card">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"El mejor café que he probado en años. El envío llegó super rápido."</p>
+                    <strong><i class="fa-solid fa-user-check"></i> María G.</strong>
+                </div>
+                <div class="resena-card">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"El tueste del Espresso Roast es perfecto para mi cafetera italiana."</p>
+                    <strong><i class="fa-solid fa-user-check"></i> Carlos R.</strong>
+                </div>
+                <div class="resena-card">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p>"Excelente atención y el aroma al abrir el paquete es increíble."</p>
+                    <strong><i class="fa-solid fa-user-check"></i> Laura M.</strong>
+                </div>
+                <div class="resena-card">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"Compré el Blend de la Casa para la oficina y ahora todos lo aman."</p>
+                    <strong><i class="fa-solid fa-user-check"></i> Javier T.</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto + Mapa Integrado -->
+        <section id="contacto" class="contacto-section">
+            <h2 class="section-title">Ponte en Contacto</h2>
+            <p class="subtitle">¿Tienes dudas o querés hacer un pedido mayorista? Visítanos o escríbenos.</p>
+            
+            <div class="contacto-grid">
+                <form action="https://formspree.io/f/TU_FORM_ID" method="POST" class="contacto-form">
+                    <div class="form-group">
+                        <label for="nombre-contacto"><i class="fa-solid fa-user"></i> Nombre completo</label>
+                        <input type="text" id="nombre-contacto" name="name" placeholder="Ej: Ana Pérez" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email-contacto"><i class="fa-solid fa-at"></i> Correo electrónico</label>
+                        <input type="email" id="email-contacto" name="_replyto" placeholder="ejemplo@correo.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje"><i class="fa-solid fa-pen"></i> Mensaje</label>
+                        <textarea id="mensaje" name="message" rows="4" placeholder="Escribe tu consulta aquí..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit"><i class="fa-solid fa-paper-plane"></i> Enviar Mensaje</button>
+                </form>
+
+                <div class="mapa-container">
+                    <h3><i class="fa-solid fa-location-dot"></i> Nuestro Local</h3>
+                    <iframe 
+                        src="https://www.google.com/maps?q=Obelisco%20de%20Buenos%20Aires&z=16&output=embed" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Botón Flotante de Carrito hacia finalizar.html -->
+    <a href="finalizar.html" class="cart-float" aria-label="Ir a Finalizar Compra">
+        <i class="fa-solid fa-cart-shopping"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            <p>&copy; 2026 Café Natura. Todos los derechos reservados.</p>
+            <p>Proyecto Final Front-End JS - TalentoTech.</p>
+        </div>
+    </footer>
+
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.12.4/dist/sweetalert2.all.min.js"></script>
+
+    <!-- Scripts del proyecto (el orden importa) -->
+    <script src="js/productos.js"></script>
+    <script src="js/carrito.js"></script>
+    <script src="js/index.js"></script>
+
+</body>
+</html>

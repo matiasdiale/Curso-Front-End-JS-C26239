@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "nombre": "Espresso Roast",
+    "categoria": "Tueste Oscuro",
+    "descripcion": "Notas intensas a chocolate amargo y avellanas. Ideal para espresso y cafetera italiana.",
+    "precio": 12500,
+    "imagen": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "id": 2,
+    "nombre": "Colombia Suave",
+    "categoria": "Tueste Medio",
+    "descripcion": "Aroma frutal con acidez equilibrada y notas acarameladas de origen único.",
+    "precio": 13800,
+    "imagen": "https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "id": 3,
+    "nombre": "Blend de la Casa",
+    "categoria": "Blend Especial",
+    "descripcion": "Nuestra mezcla secreta de granos seleccionados para un café balanceado y cremoso.",
+    "precio": 11900,
+    "imagen": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "id": 4,
+    "nombre": "Brasil Santos Bourbon",
+    "categoria": "Tueste Medio",
+    "descripcion": "Cuerpo sedoso, baja acidez y notas dulces a nuez tostada y cacao.",
+    "precio": 12900,
+    "imagen": "./img/brasil-santos-bourbon.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Etiopía Yirgacheffe",
+    "categoria": "Tueste Claro",
+    "descripcion": "Perfil floral y cítrico brillante, recomendado para métodos filtrados como V60 o Chemex.",
+    "precio": 15400,
+    "imagen": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "id": 6,
+    "nombre": "Descafeinado Suizo",
+    "categoria": "Descafeinado",
+    "descripcion": "Procesado natural con agua de montaña, conservando todo el sabor y aroma sin cafeína.",
+    "precio": 13200,
+    "imagen": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "id": 7,
+    "nombre": "Perú Chanchamayo Orgánico",
+    "categoria": "Tueste Medio",
+    "descripcion": "Cultivado en altura de forma orgánica, con aroma dulce a vainilla, almendras y final limpio.",
+    "precio": 14200,
+    "imagen": "https://images.unsplash.com/photo-1511920170033-f8396924c348?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "id": 8,
+    "nombre": "Guatemala Antigua Volcánico",
+    "categoria": "Tueste Oscuro",
+    "descripcion": "Cuerpo robusto y aterciopelado con notas especiadas, caramelo tostado y cacao amargo.",
+    "precio": 14900,
+    "imagen": "https://images.unsplash.com/photo-1507133750040-4a8f57021571?w=500&auto=format&fit=crop&q=60"
+  },
+{
+    "id": 9,
+    "nombre": "Taza Cerámica Café Natura",
+    "categoria": "Accesorios",
+    "descripcion": "Juego artesanal de cerámica esmaltada de 200 ml con plato a juego, ideal para cappuccino o flat white.",
+    "precio": 16500,
+    "imagen": "./img/taza-cafe-natura.jpg"
+  },
+  {
+    "id": 10,
+    "nombre": "Cafetera Italiana Moka Natura",
+    "categoria": "Cafeteras",
+    "descripcion": "Cafetera de aluminio fundido para 6 pocillos con mango antitérmico y válvula de seguridad.",
+    "precio": 34900,
+    "imagen": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "id": 11,
+    "nombre": "Prensa Francesa Vidrio y Acero",
+    "categoria": "Cafeteras",
+    "descripcion": "Jarra de vidrio borosilicato de 600 ml con doble filtro de acero inoxidable para infusiones con cuerpo.",
+    "precio": 29800,
+    "imagen": "./img/prensa-francesa-vidrio-acero.jpg"
+  },
+  {
+    "id": 12,
+    "nombre": "Cuchara Barista Acero",
+    "categoria": "Accesorios",
+    "descripcion": "Set en acero inoxidable 304 con bombilla filtrante y cuchara medidora grabada Café Natura.",
+    "precio": 11200,
+    "imagen": "./img/cuchara_barista.jpg"
+  }
+]

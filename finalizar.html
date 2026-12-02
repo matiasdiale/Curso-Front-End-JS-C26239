@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Compra | Café Natura</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="styles_viejo.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <h1><i class="fa-solid fa-mug-hot"></i> CAFÉ NATURA</h1>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html"><i class="fa-solid fa-arrow-left"></i> Volver a la tienda</a></li>
+                <li>
+                    <a href="finalizar.html" class="nav-carrito">
+                        <i class="fa-solid fa-cart-shopping"></i> Carrito
+                        <span id="contador-carrito" class="cart-count-inline">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="checkout-section">
+        <h2 class="section-title">Finalizar Compra</h2>
+        <p class="subtitle">Revisá tu pedido y completá tus datos para coordinar el envío.</p>
+
+        <div class="bloque-checkout">
+            <!-- Columna 1: Resumen del carrito -->
+            <section class="resumen-carrito">
+                <h3><i class="fa-solid fa-bag-shopping"></i> Tu Pedido</h3>
+                <div id="lista-carrito"></div>
+
+                <p class="total">Total: <span id="total-carrito">$0,00</span></p>
+                <button class="boton-secundario" onclick="vaciarCarrito(); mostrarCarrito();">
+                    <i class="fa-solid fa-trash"></i> Vaciar carrito
+                </button>
+            </section>
+
+            <!-- Columna 2: Formulario del comprador -->
+            <section class="formulario-compra">
+                <h3><i class="fa-solid fa-user"></i> Tus Datos</h3>
+
+                <div class="form-group">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" placeholder="Ej: Ana Pérez">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" placeholder="ana@mail.com">
+                </div>
+
+                <button class="btn-submit" onclick="finalizarCompra()">
+                    <i class="fa-solid fa-check"></i> Confirmar Compra
+                </button>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Café Natura. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.12.4/dist/sweetalert2.all.min.js"></script>
+    <script src="js/productos.js"></script>
+    <script src="js/carrito.js"></script>
+    <script src="js/finalizar.js"></script>
+
+</body>
+</html>
